@@ -1,6 +1,6 @@
-# Sign Quest Landing Page
+# Sign Quest website — updated brand / repo-native imagery
 
-A Vercel-ready React/Vite landing page for Sign Quest.
+This version keeps the clean, restrained redesign direction but replaces the generated photography with original assets from the supplied Sign Quest repository and updates the site around the current frog / SignQuest branding.
 
 ## Run locally
 
@@ -9,19 +9,29 @@ npm install
 npm run dev
 ```
 
-## Deploy on Vercel
+Vite will print the local URL (normally `http://localhost:5173`).
 
-1. Push this folder to GitHub.
-2. Import the repo in Vercel.
-3. Use these settings:
-   - Framework Preset: Vite
-   - Build Command: `npm run build`
-   - Output Directory: `dist`
-4. Deploy.
+## Production build
 
-## Quick edits
+```bash
+npm run build
+npm run preview
+```
 
-- Main page content: `src/App.jsx`
-- Styling: `src/App.css`
-- Images: `src/assets/`
-- Playtest/demo buttons: edit the `PLAYTEST_LINK` and `DEMO_LINK` constants in `src/App.jsx`.
+## Brand assets
+
+- `public/assets/signquest-icon.png` — frog mark; also used as favicon
+- `public/assets/signquest-wordmark.png` — updated SignQuest wordmark
+- `public/assets/signquest-lockup.png` — combined mark + wordmark
+
+Core colors are sampled from the updated logo:
+
+- Navy / blue: `#173F62`, `#236595`
+- Sky blue: `#63C6EC`, `#DFF1FB`
+- Orange: `#F14D1B`
+- Yellow: `#FEC34A`
+- Frog green: `#85A04C`
+
+## Repo-native imagery
+
+Everything under `public/assets/repo/` is copied directly from the supplied Sign Quest repo. No generated photography is used in this build.

@@ -1,27 +1,289 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sign Quest is an adaptive ASL learning platform with Deaf-led instruction, camera-based practice, and personalized learning." />
+  <meta name="theme-color" content="#dff1fb" />
+  <link rel="icon" type="image/png" href="/assets/signquest-icon.png" />
+  <link rel="apple-touch-icon" href="/assets/signquest-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <title>Sign Quest | Learn ASL by actually signing</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand-lockup" href="#top" aria-label="Sign Quest home">
+        <img src="/assets/signquest-lockup.png" alt="Sign Quest" />
+      </a>
 
-    <link rel="icon" type="image/png" href="/sq_logo.png?v=2" />
-    <link rel="apple-touch-icon" href="/sq_logo.png?v=2" />
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Sign Quest is a game-style ASL learning app with short lessons, real-time camera feedback, and practice quests for beginners."
-    />
-    <meta property="og:title" content="Sign Quest | ASL learning, rebuilt" />
-    <meta
-      property="og:description"
-      content="Learn ASL through quests, games, and real-time practice feedback."
-    />
-    <meta property="og:type" content="website" />
+      <nav id="site-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#learners">For learners</a>
+        <a href="#organizations">For organizations</a>
+        <a href="#about">About</a>
+      </nav>
 
-    <title>Sign Quest | ASL learning, rebuilt</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+      <a class="button button-small desktop-cta" href="#get-started">Start learning</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">The adaptive ASL tutor that can see you sign</p>
+        <h1>Learn ASL by actually signing.</h1>
+        <p class="hero-subtitle">Deaf-led instruction, camera-based practice, and a curriculum personalized around why you need ASL — so you learn to communicate, not just memorize vocabulary.</p>
+
+        <div class="hero-actions">
+          <a class="button" href="#product">See the product</a>
+          <a class="button button-secondary" href="#how-it-works">How it works</a>
+        </div>
+
+        <p class="hero-audience">Built for families, students, and professionals learning ASL.</p>
+      </div>
+
+      <div class="hero-lesson" aria-label="Sign Quest lesson preview">
+        <div class="lesson-topbar">
+          <div class="mini-brand">
+            <img src="/assets/signquest-icon.png" alt="" />
+            <span>Sign Quest</span>
+          </div>
+          <span class="unit-chip">Unit 2 · Conversations</span>
+        </div>
+
+        <div class="hero-reference">
+          <div class="reference-heading">
+            <span>Reference sign</span>
+            <strong>HELLO</strong>
+          </div>
+          <div class="reference-image-wrap">
+            <img src="/assets/showcase/hero-signer.jpg" alt="Person practicing ASL with hand tracking in Sign Quest" />
+          </div>
+        </div>
+
+        <div class="feedback-card">
+          <span class="feedback-kicker">Camera feedback</span>
+          <strong>Nice work.</strong>
+          <p><i class="status-dot good"></i>Hand position</p>
+          <p><i class="status-dot good"></i>Movement</p>
+          <p><i class="status-dot warn"></i>Adjust orientation</p>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section class="principles section-shell" id="how-it-works">
+      <div class="section-heading centered">
+        <p class="eyebrow">Why Sign Quest</p>
+        <h2>Watching a sign isn’t the same as learning to sign.</h2>
+      </div>
+
+      <div class="principle-grid">
+        <article>
+          <span class="index">01</span>
+          <h3>Practice with feedback</h3>
+          <p>Use your camera to practice signing and understand what to improve while the motion is still fresh.</p>
+        </article>
+        <article>
+          <span class="index">02</span>
+          <h3>Learn what matters to you</h3>
+          <p>Your lessons adapt around why you’re learning ASL and where you repeatedly struggle.</p>
+        </article>
+        <article>
+          <span class="index">03</span>
+          <h3>Learn from Deaf-led instruction</h3>
+          <p>Curriculum and instruction should be grounded in the language and community learners are joining.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="product section-shell" id="product">
+      <div class="product-copy">
+        <p class="eyebrow">The real product loop</p>
+        <h2>Don’t just watch. Practice.</h2>
+        <p>Sign Quest turns lessons into active production: watch the sign, perform it yourself, get immediate feedback, and use that performance to shape what comes next.</p>
+        <div class="product-note">
+          <strong>Updated product visuals.</strong>
+          <span>The screenshots below reflect the current Sign Quest direction: camera-based practice, guided lessons, and interactive review loops.</span>
+        </div>
+      </div>
+
+      <figure class="product-visual" aria-label="Sign Quest product preview">
+        <img src="/assets/showcase/practice-interface.png" alt="Sign Quest practice screen showing a learner receiving live ASL feedback" />
+      </figure>
+    </section>
+
+    <section class="showcase section-shell" id="showcase">
+      <div class="section-heading centered narrow">
+        <p class="eyebrow">Inside the experience</p>
+        <h2>See how Sign Quest turns practice into progress.</h2>
+      </div>
+
+      <div class="showcase-grid">
+        <article class="showcase-card">
+          <div class="showcase-image">
+            <img src="/assets/showcase/quiz-interface.png" alt="Sign Quest interactive ASL quiz and scoring screen" />
+          </div>
+          <div class="showcase-copy">
+            <span>01</span>
+            <h3>Interactive quiz and scoring flow</h3>
+            <p>Game-like review keeps repetition engaging while reinforcing recognition, recall, and confidence.</p>
+          </div>
+        </article>
+
+        <article class="showcase-card">
+          <div class="showcase-image">
+            <img src="/assets/showcase/lesson-interface.png" alt="Sign Quest guided ASL lesson flow screen" />
+          </div>
+          <div class="showcase-copy">
+            <span>02</span>
+            <h3>Guided lesson flow</h3>
+            <p>Short prompts, replay controls, and contextual tips help learners spend more time practicing instead of guessing.</p>
+          </div>
+        </article>
+
+        <article class="showcase-card">
+          <div class="showcase-image">
+            <img src="/assets/showcase/student-signer.jpg" alt="Sign Quest reference signer screen" />
+          </div>
+          <div class="showcase-copy">
+            <span>03</span>
+            <h3>Reference signing that feels approachable</h3>
+            <p>Clear signer visuals give learners an approachable reference before they practice the sign themselves.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="audience section-shell" id="learners">
+      <div class="section-heading centered narrow">
+        <p class="eyebrow">Learn your way</p>
+        <h2>The ASL you need depends on why you’re learning it.</h2>
+      </div>
+
+      <div class="audience-grid audience-grid-text">
+        <article class="audience-card audience-card-text">
+          <div class="audience-copy">
+            <span>Families</span>
+            <h3>Communicate through everyday moments.</h3>
+            <p>Prioritize the vocabulary and situations that matter when communicating with a Deaf child.</p>
+          </div>
+        </article>
+
+        <article class="audience-card audience-card-text">
+          <div class="audience-copy">
+            <span>Students</span>
+            <h3>Turn class material into active practice.</h3>
+            <p>Build conversational ability alongside coursework instead of relying only on recognition and quizzes.</p>
+          </div>
+        </article>
+
+        <article class="audience-card audience-card-text">
+          <div class="audience-copy">
+            <span>Professionals</span>
+            <h3>Learn the vocabulary your work actually requires.</h3>
+            <p>Focus on interactions, terms, and conversational patterns relevant to the people you serve.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="personalization">
+      <div class="personal-shell">
+        <div class="personal-copy">
+          <p class="eyebrow">Personalized learning</p>
+          <h2>Sign Quest builds around your life.</h2>
+          <p>Start with why you need ASL. That goal can shape the vocabulary, situations, and lesson order — while your signing history shows what needs more practice.</p>
+        </div>
+
+        <div class="goal-flow" aria-label="Example personalized ASL curriculum">
+          <div class="goal-card">
+            <span>Your goal</span>
+            <strong>Communicate with my Deaf toddler</strong>
+          </div>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <div class="curriculum-card">
+            <span>Your learning path</span>
+            <ol>
+              <li>Morning routine</li>
+              <li>Food &amp; mealtime</li>
+              <li>Emotions</li>
+              <li>Bath time</li>
+              <li>Getting dressed</li>
+              <li>Bedtime</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deaf-led section-shell" id="about">
+      <div class="deaf-visual deaf-visual-panel">
+        <div class="deaf-panel-inner">
+          <img class="deaf-panel-icon" src="/assets/signquest-icon.png" alt="" />
+          <p class="deaf-panel-kicker">Practice · Learn · Belong</p>
+          <h3>Language-first design for ASL learners.</h3>
+          <ul>
+            <li>Deaf-led curriculum and instruction</li>
+            <li>Camera-based practice that encourages active signing</li>
+            <li>Learning paths shaped around real communication goals</li>
+          </ul>
+        </div>
+        <div class="deaf-mark">
+          <img src="/assets/signquest-icon.png" alt="" />
+          <span>Language first.<br />Technology second.</span>
+        </div>
+      </div>
+      <div class="deaf-copy">
+        <p class="eyebrow">Deaf-led. Always.</p>
+        <h2>ASL should be taught with the Deaf community, not around it.</h2>
+        <p>The technology matters because it makes practice more available. The curriculum still has to be grounded in the language, culture, and real communication needs of the people who use ASL every day.</p>
+      </div>
+    </section>
+
+    <section class="organizations section-shell" id="organizations">
+      <div>
+        <p class="eyebrow">For schools &amp; organizations</p>
+        <h2>Give learners practice beyond the classroom.</h2>
+      </div>
+      <div>
+        <p>Structured lessons and camera-based practice can give learners another place to produce ASL between instructor sessions — while keeping the product centered on communication, not passive content consumption.</p>
+        <a class="button button-secondary" href="mailto:jshivak@illinois.edu">Explore a pilot</a>
+      </div>
+    </section>
+
+    <section class="get-started" id="get-started">
+      <img class="cta-icon" src="/assets/signquest-icon.png" alt="" />
+      <p class="eyebrow">Sign. Play. Learn.</p>
+      <h2>Learn ASL for the conversations you actually want to have.</h2>
+      <div class="get-started-actions">
+        <a class="button" href="#top">Start with Sign Quest</a>
+        <a class="text-link" href="#product">See the product</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-shell">
+      <a class="footer-brand" href="#top" aria-label="Sign Quest home">
+        <img src="/assets/signquest-lockup.png" alt="Sign Quest" />
+      </a>
+      <p>The adaptive ASL tutor that can see you sign.</p>
+      <nav aria-label="Footer navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#learners">For learners</a>
+        <a href="#organizations">For organizations</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="footer-email" href="mailto:jshivak@illinois.edu">jshivak@illinois.edu</a>
+      <small>© 2026 Sign Quest LLC</small>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
 </html>
